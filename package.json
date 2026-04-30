@@ -1,0 +1,17 @@
+{
+  "name": "fitrank",
+  "version": "1.0.0",
+  "description": "A modern full-stack fitness habit ranking app.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "fitness",
+    "habits",
+    "gamification",
+    "react"
+  ],
+  "author": "",
+  "license": "MIT"
+}
