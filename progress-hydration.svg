@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Hydration progress photo illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#06202c"/>
+      <stop offset="1" stop-color="#06120d"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#54f58d"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#bg)"/>
+  <path d="M0 390c160-80 315-80 470 0s300 78 430 0v170H0Z" fill="#38bdf8" opacity=".18"/>
+  <path d="M446 70s168 188 168 310c0 93-75 151-168 151s-168-58-168-151C278 258 446 70 446 70Z" fill="url(#water)" opacity=".95"/>
+  <path d="M360 370c22 44 55 66 101 66" fill="none" stroke="#eff6ff" stroke-width="18" stroke-linecap="round" opacity=".9"/>
+  <circle cx="572" cy="132" r="66" fill="#54f58d" opacity=".18"/>
+  <circle cx="222" cy="150" r="84" fill="#38bdf8" opacity=".12"/>
+  <text x="54" y="82" fill="#f8fafc" font-family="Arial, sans-serif" font-size="44" font-weight="800">Hydration Streak</text>
+  <text x="56" y="128" fill="#bae6fd" font-family="Arial, sans-serif" font-size="24">water intake + recovery signal</text>
+</svg>

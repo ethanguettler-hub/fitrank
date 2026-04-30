@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Activity progress photo illustration">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#102033"/>
+      <stop offset="1" stop-color="#071014"/>
+    </linearGradient>
+    <linearGradient id="path" x1="0" x2="1">
+      <stop offset="0" stop-color="#54f58d"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#sky)"/>
+  <circle cx="730" cy="105" r="60" fill="#facc15" opacity=".8"/>
+  <path d="M0 400c118-68 240-92 366-72s246 88 534 8v224H0Z" fill="#0f2a21"/>
+  <path d="M66 496c170-90 334-112 492-66 97 28 189 25 276-10" fill="none" stroke="url(#path)" stroke-width="24" stroke-linecap="round"/>
+  <ellipse cx="360" cy="296" rx="38" ry="54" fill="#dbeafe"/>
+  <circle cx="360" cy="218" r="34" fill="#dbeafe"/>
+  <path d="M330 342l-52 76M390 342l58 82M328 292l-78 14M390 292l82-50" stroke="#dbeafe" stroke-width="24" stroke-linecap="round"/>
+  <text x="54" y="82" fill="#f8fafc" font-family="Arial, sans-serif" font-size="44" font-weight="800">Activity Wins</text>
+  <text x="56" y="128" fill="#bfdbfe" font-family="Arial, sans-serif" font-size="24">steps, walking, and endurance trend</text>
+</svg>

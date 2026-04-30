@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Strength progress photo illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#12231c"/>
+      <stop offset="1" stop-color="#07111b"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" x2="1">
+      <stop offset="0" stop-color="#54f58d"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#bg)"/>
+  <circle cx="698" cy="112" r="170" fill="#54f58d" opacity=".12"/>
+  <circle cx="140" cy="450" r="190" fill="#38bdf8" opacity=".1"/>
+  <rect x="76" y="420" width="748" height="22" rx="11" fill="#1f2937"/>
+  <path d="M190 386h520" stroke="url(#glow)" stroke-width="22" stroke-linecap="round"/>
+  <rect x="130" y="329" width="78" height="120" rx="14" fill="#0f172a" stroke="#54f58d" stroke-width="8"/>
+  <rect x="692" y="329" width="78" height="120" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="8"/>
+  <path d="M446 153c49 0 88 40 88 88v92H358v-92c0-48 39-88 88-88Z" fill="#111827" stroke="#e5e7eb" stroke-width="10"/>
+  <circle cx="446" cy="105" r="48" fill="#dbeafe"/>
+  <path d="M360 252c-80 26-130 65-153 119" stroke="#dbeafe" stroke-width="34" stroke-linecap="round"/>
+  <path d="M532 252c80 26 130 65 153 119" stroke="#dbeafe" stroke-width="34" stroke-linecap="round"/>
+  <text x="54" y="78" fill="#f8fafc" font-family="Arial, sans-serif" font-size="44" font-weight="800">Strength Check</text>
+  <text x="56" y="124" fill="#9ca3af" font-family="Arial, sans-serif" font-size="24">weekly posture + lift progress</text>
+</svg>
